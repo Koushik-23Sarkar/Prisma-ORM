@@ -1,0 +1,40 @@
+// npx prisma migrate dev --name <migrate_name>         // migrate my dataBase accourding to the new changes 'schema.prisma'
+                                                        // create dataBase file and execute that file, If you open your database you will notice.
+
+// Create model
+
+model <model_name> {
+
+    <fild_name> <data_type>  <extra_things>
+    ...
+
+}
+
+
+<data_type>?    <---- "?" means required=falue
+<data_type>     <---- without means required=true
+
+<data_type> = [Int, String, Boolean, ]
+___________________________________________________________________________________________________________________________________________________________
+                        <extra_things>
+
+    (1) @id <--- primary key
+    (2) @default(<default_value>)   <--- to give default value 
+    (3) @unique         <--- for uniqueness
+    (4) @updatesdAt     <--- automatically updates the field whenever the row is updated.
+
+
+
+
+___________________________________________________________________________________________________________________________________________________________
+                    some functions
+
+    (1) now()
+    (2) cuid()
+    (3) uuid()
+    (4) autoincrement()
+    (5)
+___________________________________________________________________________________________________________________________________________________________
+                    Date_Type
+
+    (1) DateTime ---> it is used to store data and time values, such as timestamps creation dates and updates times.

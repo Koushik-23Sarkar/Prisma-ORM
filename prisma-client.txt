@@ -1,0 +1,4 @@
+Once you've created the 'prisma/schema.prisma' , you can generate these 'client' that you can use in your Node.js application.
+
+        npx prisma generate
+
